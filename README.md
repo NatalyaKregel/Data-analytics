@@ -18,3 +18,6 @@ https://datalens.yandex/sv0nbfm8coiqb?_share_link=public
 
 :point_right: [ссылка на проект №5.4 - Dashboard_Real_estate_market]
 https://datalens.yandex/qvcm2qlem4ny9?_share_link=public
+
+:point_right: [ссылка на задачи Python]
+https://docs.google.com/spreadsheets/d/1PrrS5B75VbqFy1HFPqJWqSAlfqMiGRAlmNgaLO339Ps/edit?usp=sharing
